@@ -1,0 +1,33 @@
+# Environment and secrets
+.env
+*.env.local
+
+# Go build artifacts
+server
+network-monitor
+bin/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Temporary files
+/tmp/
+*.log
+
+# Frontend artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Generated local build outputs
+*.zip
